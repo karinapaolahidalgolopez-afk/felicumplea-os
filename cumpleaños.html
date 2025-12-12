@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Felicumpleaños🎉</title>
+  <style>
+    :root{
+      --bg:#fffaf0;
+      --card:#ffffff;
+      --accent:#ff6f91;
+      --text:#222;
+      --shadow: 0 6px 18px rgba(0,0,0,0.08);
+      --radius:16px;
+      font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    body{
+      margin:0;
+      background: linear-gradient(180deg,#fff9f5 0%, #fffaf0 100%);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:28px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-height:100vh;
+    }
+    .container{
+      width:100%;
+      max-width:960px;
+      background:var(--card);
+      border-radius:20px;
+      box-shadow:var(--shadow);
+      padding:28px;
+      box-sizing:border-box;
+    }
+    header{
+      display:flex;
+      gap:16px;
+      align-items:center;
+      justify-content:space-between;
+      flex-wrap:wrap;
+    }
+    .title {
+      display:flex;
+      gap:12px;
+      align-items:center;
+    }
+    .badge{
+      background:var(--accent);
+      color:#fff;
+      padding:10px 14px;
+      border-radius:12px;
+      font-weight:700;
+      box-shadow: 0 6px 16px rgba(255,111,145,0.12);
+    }
+    h1{
+      margin:0;
+      font-size:clamp(20px,3.5vw,32px);
+      letter-spacing:-0.02em;
+    }
+    p.lead{
+      margin:6px 0 0 0;
+      color:#444;
+      font-size:14px;
+    }
+
+    .hero{
+      display:grid;
+      grid-template-columns: 1fr 320px;
+      gap:20px;
+      margin-top:22px;
+    }
+    .card{
+      background:linear-gradient(180deg,#fff 0%, #fffaf5 100%);
+      border-radius:var(--radius);
+      padding:18px;
+      box-shadow:var(--shadow);
+    }
+    .gallery{
+      display:grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap:8px;
+    }
+    .gallery img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      border-radius:12px;
+      display:block;
+    }
+    .side{
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+    }
+    .message{
+      font-size:16px;
+      line-height:1.4;
+      padding:12px;
+      border-radius:12px;
+      background: linear-gradient(90deg,#fffefc, #fff7f8);
+    }
+    .big-img{
+      border-radius:12px;
+      overflow:hidden;
+      display:block;
+    }
+    .big-img img{ width:100%; height:100%; object-fit:cover; display:block; }
+
+    .cta{
+      margin-top:8px;
+      display:flex;
+      gap:8px;
+      flex-wrap:wrap;
+    }
+    .btn{
+      padding:10px 14px;
+      border-radius:12px;
+      border:0;
+      cursor:pointer;
+      font-weight:600;
+    }
+    .btn.primary{
+      background:var(--accent);
+      color:#fff;
+      box-shadow:0 8px 20px rgba(255,111,145,0.14);
+    }
+    .btn.ghost{
+      background:transparent;
+      border:1px solid #eee;
+      color:#444;
+    }
+
+    footer{
+      margin-top:18px;
+      font-size:13px;
+      color:#666;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+
+    /* Responsive */
+    @media (max-width:880px){
+      .hero{ grid-template-columns: 1fr; }
+      .gallery{ grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (max-width:460px){
+      .gallery{ grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="title">
+        <div class="badge">¡Feliz cumple!</div>
+        <div>
+          <h1>Para mi novio </h1>
+          <p class="lead">Para ti mi vida 🎂</p>
+        </div>
+      </div>
+      <div style="text-align:right;">
+      
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="card">
+        <div class="gallery">
+          <!-- Imagen 1 -->
+          <img alt="Snoopy celebrando" src="Peanuts-Happy-Birthday-Charlie-Brown-Snoopy-Cake-Party-Hats-Edible-Cake-Topper-Image-ABPID08067_bfb20fac-362c-4fa4-8517-0c95da81a787.e564607963f9d8887c3b3fc4b9f4cb02.avif">
+          <!-- Imagen 2 -->
+          <img alt="Snoopy con helado" src="sn-color.jpg">
+          <!-- Imagen 3 -->
+          <img alt="Snoopy clásico" src="1b22626edf6143012b29988f79aa45aa.jpg">
+          <!-- Imagen 4 -->
+          
+        </div>
+      </div>
+
+      <aside class="side">
+        <div class="card message">
+          <h3 style="margin:0 0 8px 0;">Mensaje especial</h3>
+          <p style="margin:0;">
+            Te hago esta pequeña pagina para que sepas que eres lo mas especial para mi, que en un futuro todo lo que nos prometamos se pueda cumplir.
+            Gracias por ser mi compañía en todas las aventuras. Te amo. ❤️
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="big-img" style="height:160px;">
+            <img alt="Snoopy en pastel" src="corazon.jpg" height="100px" >
+          </div>
+
+          <div class="cta" style="margin-top:12px;">
+            <button class="btn primary" onclick="alert('¡Feliz cumpleaños! 🎉')">Enviar dedicatoria</button>
+            <button class="btn ghost" onclick="document.querySelector('body').scrollIntoView({behavior:'smooth'})">Ver arriba</button>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <footer>
+      
+    </footer>
+  </div>
+</body>
+</html>
